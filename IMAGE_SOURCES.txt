@@ -1,0 +1,4 @@
+Service-specific editorial images are loaded from images.unsplash.com (external CDN).
+Images are illustrative, not photographs of NABA clients or staff.
+Air ticketing: aircraft; Visit visa: travel; Study abroad: graduation; Work permit: business; Visa documentation: paperwork; Visa consultancy: consultation; University admission: university; Hajj Umrah: mosque.
+An internet connection is required for these images. Replace URLs with licensed local photos for fully offline use.

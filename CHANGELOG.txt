@@ -1,0 +1,1 @@
+Updated homepage carousel to four service-specific slides using locally stored images. All people shown in the new banner artwork are male; Hajj & Umrah slide uses the supplied Makkah image. Original responsive navigation and automatic slider remain.
